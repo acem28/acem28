@@ -17,10 +17,10 @@ Based in Tirana, Albania · Albanian / English
 |---|---|---|
 | [**Director**](https://github.com/acem28/claude-director) | Orchestration layer for coding agents: a hook-based policy engine, an evidence ledger with labelled claims, plans that must state their own strongest objection, graded delivery, and owner approval for every consequential action. 73 tests. | TypeScript, React (TSX), agent mod API, git worktrees |
 | [**Jarvis**](https://github.com/acem28/jarvis) | AI site-office manager on Telegram. It logs attendance, expenses and payments to Excel, drafts monthly payment claims, transcribes voice notes offline and schedules its own day. Totals come only from code. | Python, openpyxl, faster-whisper, Google Calendar API, agent runtime + subagents |
-| [**Agent memory**](https://github.com/acem28/claude-brain) | Persistent long-term memory for a coding agent: a Markdown vault, lifecycle hooks, missed-session recovery and backups that pass a secret scan first. | PowerShell, Markdown/Obsidian, git |
+| **Agent memory** (private) | Persistent long-term memory for a coding agent: a Markdown vault, lifecycle hooks, missed-session recovery and backups that pass a secret scan first. | PowerShell, Markdown/Obsidian, git |
 | [**Tower 21: ETABS pipeline**](https://github.com/acem28/etabs-tower-analysis) | Python drives ETABS through its COM API to build, analyse and check a 21-storey + 4-basement RC tower to Eurocode 2/8. It compares ~9 schemes and generates the report, drawings, IFC and a 3D viewer. | Python, comtypes, ETABS OAPI, ezdxf, ifcopenshell |
 | [**Rebar 3D Takeoff**](https://github.com/acem28/rebar-3d-takeoff) | Concrete, formwork and rebar takeoff from structural drawings: a bar-by-bar 3D model, Excel booklets, LP/MILP cutting-stock optimisation and a three.js viewer, with self-checks on every run. | Python, SciPy (HiGHS), shapely, three.js |
-| [**Scroll-Driven Build Story**](https://github.com/acem28/scroll-build-story) | Bilingual contractor website whose hero is a scroll-driven SVG story of a building rising in seven stages. No libraries. | HTML, CSS, vanilla JS, SVG |
+| **Scroll-Driven Build Story** (private) | Bilingual contractor website whose hero is a scroll-driven SVG story of a building rising in seven stages. No libraries. | HTML, CSS, vanilla JS, SVG |
 | [**Donchian TrendRider**](https://github.com/acem28/donchian-trendrider) | Research project: a test-driven trend-following engine with one pure strategy core shared by an IS/OOS backtester and a guarded demo-account executor. | Python, pandas, MetaTrader 5 API, pytest |
 
 ## What I work with
@@ -42,4 +42,4 @@ Based in Tirana, Albania · Albanian / English
 
 ---
 
-*Most repositories are private. Access is available on request.*
+*Two projects are private because they hold live or client data. Access is available on request.*
