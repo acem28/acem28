@@ -7,8 +7,6 @@ engineering. My projects take engineering and site-office workflows, such as sei
 payment claims and daily site admin, and turn them into reproducible, testable software. Deterministic code owns
 every number, and agents handle the conversation and orchestration.
 
-Based in Tirana, Albania · Albanian / English
-
 ---
 
 ## Featured projects
